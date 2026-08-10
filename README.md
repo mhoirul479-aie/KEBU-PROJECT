@@ -156,3 +156,11 @@ Bukan hanya membangun AI yang mampu memproses data, tetapi membangun kecerdasan 
 
 **From Data to Knowledge.
 From Knowledge to Value.**
+
+## License
+
+KEBU PROJECT is licensed under the MIT License.
+
+Copyright (c) 2026 Mohamad Hoirul Anam.
+
+See the [LICENSE](./LICENSE) file for details.
