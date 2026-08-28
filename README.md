@@ -1,4 +1,4 @@
-![image](https://drive.google.com/file/d/1ftGjaZkbI84Q7yDa12BkUwntqpiiinbL/view?usp=drivesdk)
+![image](https://e.top4top.io/p_38929qmjo1.png)
 
 # KEBU-PROJECT
 > **Extract the Sweetness of Data.**
