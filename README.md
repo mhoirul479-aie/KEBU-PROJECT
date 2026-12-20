@@ -123,9 +123,9 @@ Struktur dan cakupan proyek akan terus berkembang seiring proses pengembangan KE
 
 Repository utama KEBU PROJECT:
 
-**GitHub:** 
+**GitHub:** [KEBU-PROJECT](./KEBU-PROJECT)
 
-Repository atau proyek terkait: [KEBU-PROJECT](./KEBU-PROJECT)
+Repository atau proyek terkait:
 
 * [Project 01: KEBU - Tutor SI UT](./KEBU%20-%20Tutor%20SI%20UT)
 
