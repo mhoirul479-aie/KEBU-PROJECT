@@ -125,11 +125,9 @@ Repository utama KEBU PROJECT:
 
 **GitHub:** 
 
-Repository atau proyek terkait: [KEBU-PROHECT](./KEBU-PROJECT)
+Repository atau proyek terkait: [KEBU-PROJECT](./KEBU-PROJECT)
 
-* [Project 01 — Coming Soon]
-* [Project 02 — Coming Soon]
-* [Project 03 — Coming Soon]
+* [Project 01: KEBU - Tutor SI UT](./KEBU%20-%20Tutor%20SI%20UT)
 
 ---
 
