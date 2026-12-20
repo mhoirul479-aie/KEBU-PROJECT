@@ -131,14 +131,6 @@ Repository atau proyek terkait:
 
 ---
 
-## Documentation
-
-Dokumentasi mengenai arsitektur, eksperimen, model, teknologi, dan pengembangan KEBU PROJECT akan ditambahkan secara bertahap.
-
-**Documentation:** [Coming Soon]
-
----
-
 ## Vision
 
 KEBU PROJECT dibangun dengan sebuah prinsip sederhana:
