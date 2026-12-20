@@ -107,7 +107,6 @@ KEBU PROJECT dirancang sebagai proyek yang dapat berkembang menjadi sebuah ekosi
 Beberapa pengembangan dapat mencakup:
 
 * AI Assistant
-* AI Tutor
 * AI Agent
 * Machine Learning
 * Generative AI
@@ -124,9 +123,9 @@ Struktur dan cakupan proyek akan terus berkembang seiring proses pengembangan KE
 
 Repository utama KEBU PROJECT:
 
-**GitHub:** [Coming Soon]
+**GitHub:** 
 
-Repository atau proyek terkait:
+Repository atau proyek terkait: [KEBU-PROHECT](./KEBU-PROJECT)
 
 * [Project 01 — Coming Soon]
 * [Project 02 — Coming Soon]
