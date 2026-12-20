@@ -8,9 +8,9 @@ Proyek ini dibuat sebagai **submission Capstone Project** untuk program **Hackti
 ## Arsitektur & Alur Kerja (Flow)
 Sistem dibangun menggunakan **Langflow** dengan alur kerja dasar (*basic agentic flow*):
 
+![Alur Kerja KEBU Tutor UT](assets/Workflow KEBU - Tutor SI UT.png)
+
 ```text
 [Prompt Template] ──► (Agent Instructions) ─┐
 [Read File]       ──► (Tools / Raw Content) ├──► [Agent (gemini-3.8-flash)] ──► [Chat Output]
 [Chat Input]      ──► (User Input)         ─┘
-
-![Alur Kerja KEBU Tutor UT](assets/Workflow KEBU - Tutor SI UT.png)
