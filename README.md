@@ -1,143 +1,146 @@
 ![image](https://e.top4top.io/p_38929qmjo1.png)
 
+![image](https://e.top4top.io/p_38929qmjo1.png)
+
 # KEBU-PROJECT
+
 > **Extract the Sweetness of Data.**
 
-**KEBU PROJECT** adalah proyek pengembangan dan pemanfaatan **Artificial Intelligence (AI)** yang berangkat dari sebuah konsep sederhana: mengolah sesuatu yang mentah melalui proses hingga menghasilkan sesuatu yang bernilai dan bermanfaat.
+**KEBU PROJECT** is an Artificial Intelligence (AI) development and utilization project built upon a simple concept: transforming raw materials through a process into something valuable and beneficial.
 
-Nama **KEBU** terinspirasi dari dua hal: **Kecerdasan Buatan** dan **tebu**.
+The name **KEBU** is inspired by two concepts: **Kecerdasan Buatan (Artificial Intelligence)** and **tebu (sugarcane)**.
 
 ---
 
-## Filosofi KEBU
+## KEBU Philosophy
 
-### Mengapa bernama KEBU?
+### Why is it called KEBU?
 
-KEBU berasal dari dua konsep yang sengaja disatukan menjadi satu identitas: **Kecerdasan Buatan** dan **tebu**.
+KEBU originates from two concepts intentionally combined into a single identity: **Kecerdasan Buatan (Artificial Intelligence)** and **tebu (sugarcane)**.
 
-Nama ini bukan hanya sebuah singkatan. Tebu digunakan sebagai representasi visual dan filosofis tentang bagaimana sebuah kecerdasan buatan bekerja, berkembang, dan memberikan manfaat.
+The name is not merely an abbreviation. Sugarcane serves as a visual and philosophical representation of how artificial intelligence works, develops, and provides benefits.
 
-### 1. KEBU — Kecerdasan Buatan
+### 1. KEBU — Artificial Intelligence
 
-**KEBU** merupakan singkatan dari:
+**KEBU** stands for:
 
 > **KE**cerdasan **BU**atan
 
-Nama ini menjadi identitas utama proyek yang berfokus pada pengembangan dan pemanfaatan teknologi **Artificial Intelligence**.
+The name serves as the primary identity of a project focused on the development and utilization of **Artificial Intelligence** technology.
 
-### 2. KEBU — Plesetan dari Tebu
+### 2. KEBU — Inspired by Sugarcane
 
-KEBU sengaja dibuat menyerupai kata **tebu**.
+KEBU is intentionally designed to resemble the word **tebu (sugarcane)**.
 
-Karena itu, tebu menjadi bagian dari identitas visual KEBU PROJECT. Batang tebu dapat direpresentasikan sebagai karakter AI yang menjadi maskot proyek.
+Therefore, sugarcane becomes part of the visual identity of KEBU PROJECT. The sugarcane stalk can be represented as an AI character that serves as the project's mascot.
 
-Konsep tersebut membuat KEBU memiliki identitas yang berbeda dari nama-nama AI yang umumnya menggunakan istilah futuristik atau abstrak.
+This concept gives KEBU a distinctive identity compared to AI names that commonly use futuristic or abstract terms.
 
-### 3. Tebu — Sesuatu yang Disukai Banyak Orang
+### 3. Sugarcane — Something Enjoyed by Many
 
-Tebu identik dengan rasa **manis** dan sesuatu yang dapat dinikmati.
+Sugarcane is associated with **sweetness** and something that can be enjoyed.
 
-Hal tersebut menjadi simbol harapan KEBU bahwa teknologi AI tidak hanya harus canggih, tetapi juga:
+This represents KEBU's aspiration that AI technology should not only be advanced, but also:
 
-* bermanfaat,
-* mudah digunakan,
-* dapat diakses,
-* dan memberikan pengalaman yang baik bagi manusia.
+- Beneficial.
+- Easy to use.
+- Accessible.
+- Capable of providing a positive user experience.
 
-Teknologi seharusnya tidak hanya menunjukkan seberapa pintar sebuah sistem, tetapi juga seberapa besar manfaat yang dapat diberikan kepada penggunanya.
+Technology should not only demonstrate how intelligent a system is, but also how much value it can provide to its users.
 
-### 4. Ekstraksi — Mengambil "Manis" dari Data
+### 4. Extraction — Extracting the "Sweetness" from Data
 
-Untuk mendapatkan rasa manis dari tebu, diperlukan sebuah proses ekstraksi.
+To obtain sweetness from sugarcane, an extraction process is required.
 
-Konsep tersebut dianalogikan dengan cara kerja AI.
+This concept is analogous to how AI works.
 
-Data pada awalnya dapat berupa informasi mentah yang belum memiliki nilai langsung bagi pengguna. Melalui berbagai proses pengolahan, pembelajaran, dan analisis, data tersebut dapat menghasilkan sesuatu yang lebih bernilai.
+Data may initially consist of raw information that has no immediate value to its users. Through various processes of data processing, learning, and analysis, it can produce something more valuable.
 
-Secara sederhana:
-
-```text
-Data → Proses → Pengetahuan → Manfaat
-```
-
-Seperti:
+In simple terms:
 
 ```text
-Tebu → Ekstraksi → Sari → Manis
+Data → Process → Knowledge → Value
 ```
 
-KEBU mengambil **"manisnya" data**.
+Just as:
 
-Dalam konteks AI, "manis" tersebut dapat berupa informasi, pengetahuan, prediksi, keputusan, rekomendasi, maupun solusi.
+```text
+Sugarcane → Extraction → Juice → Sweetness
+```
 
-### 5. Ruas Tebu — Tahapan dalam Proses AI
+KEBU extracts the **"sweetness" of data**.
 
-Batang tebu memiliki ruas-ruas yang terbentuk sepanjang pertumbuhannya.
+In the context of AI, this sweetness may take the form of information, knowledge, predictions, decisions, recommendations, or solutions.
 
-Ruas tersebut menjadi representasi dari tahapan dalam perjalanan sebuah sistem AI.
+### 5. Sugarcane Segments — Stages of the AI Process
 
-Dalam Machine Learning dan Neural Network, sebuah hasil tidak muncul begitu saja. Terdapat berbagai proses pengolahan, pembelajaran, dan transformasi sebelum sistem menghasilkan sebuah output.
+Sugarcane stalks contain segments that form throughout their growth.
 
-Setiap ruas dapat dipandang sebagai sebuah tahapan dalam perjalanan kecerdasan:
+These segments represent the different stages in the development of an AI system.
+
+In Machine Learning and Neural Networks, results do not emerge instantly. Various processes of data processing, learning, and transformation take place before a system produces an output.
+
+Each segment can be viewed as a stage in the journey of intelligence:
 
 ```text
 Input → Processing → Learning → Reasoning → Output
 ```
 
-Seperti batang tebu yang terus tumbuh melalui ruas-ruasnya, **KEBU PROJECT merepresentasikan kecerdasan yang terus berkembang melalui proses pembelajaran.**
+Just as sugarcane continues to grow through its segments, **KEBU PROJECT represents intelligence that continuously evolves through learning processes.**
 
 ---
 
-## Inti Filosofi
+## Core Philosophy
 
-> **KEBU adalah kecerdasan yang mengolah data untuk mengambil "manisnya" pengetahuan dan mengubahnya menjadi sesuatu yang bermanfaat bagi manusia.**
+> **KEBU is intelligence that processes data to extract the "sweetness" of knowledge and transform it into something beneficial for humanity.**
 
-Tebu menjadi simbol bahwa sesuatu yang sederhana dapat melalui sebuah proses dan menghasilkan sesuatu yang bernilai.
+Sugarcane symbolizes how something simple can undergo a process and produce something valuable.
 
-KEBU PROJECT bukan hanya tentang membuat AI menjadi lebih pintar.
+KEBU PROJECT is not merely about making AI smarter.
 
-**KEBU PROJECT adalah tentang membuat kecerdasan menjadi lebih bermanfaat.**
+**KEBU PROJECT is about making intelligence more beneficial.**
 
 ---
 
-## Project
+## Projects
 
-KEBU PROJECT dirancang sebagai proyek yang dapat berkembang menjadi sebuah ekosistem AI dengan berbagai aplikasi dan eksperimen.
+KEBU PROJECT is designed to evolve into an AI ecosystem consisting of various applications and experiments.
 
-Beberapa pengembangan dapat mencakup:
+Potential areas of development include:
 
-* AI Assistant
-* AI Agent
-* Machine Learning
-* Generative AI
-* Local AI
-* AI Automation
-* AI API
-* Eksperimen dan penelitian AI
+- AI Assistant
+- AI Agent
+- Machine Learning
+- Generative AI
+- Local AI
+- AI Automation
+- AI API
+- AI Experiments and Research
 
-Struktur dan cakupan proyek akan terus berkembang seiring proses pengembangan KEBU PROJECT.
+The structure and scope of the project will continue to evolve alongside the development of KEBU PROJECT.
 
 ---
 
 ## Repository
 
-Repository utama KEBU PROJECT:
+Main KEBU PROJECT repository:
 
 **GitHub:** [KEBU-PROJECT](./KEBU-PROJECT)
 
-Repository atau proyek terkait:
+Related repositories or projects:
 
-* [Project 01: KEBU - Tutor SI UT](./KEBU%20-%20Tutor%20SI%20UT)
+- [Project 01: KEBU - Tutor SI UT](./KEBU%20-%20Tutor%20SI%20UT)
 
 ---
 
 ## Vision
 
-KEBU PROJECT dibangun dengan sebuah prinsip sederhana:
+KEBU PROJECT is built upon a simple principle:
 
 > **Build intelligence that creates value.**
 
-Bukan hanya membangun AI yang mampu memproses data, tetapi membangun kecerdasan yang mampu mengubah data menjadi sesuatu yang benar-benar berguna.
+Not merely building AI capable of processing data, but developing intelligence that transforms data into something genuinely useful.
 
 ---
 
@@ -145,11 +148,18 @@ Bukan hanya membangun AI yang mampu memproses data, tetapi membangun kecerdasan 
 
 **Extract the Sweetness of Data.**
 
-**From Data to Knowledge.
+**From Data to Knowledge.  
 From Knowledge to Value.**
+
+---
 
 ## License
 
+KEBU PROJECT is licensed under the MIT License.
+
+Copyright (c) 2026 Mohamad Hoirul Anam.
+
+See the [LICENSE](./LICENSE) file for details.
 KEBU PROJECT is licensed under the MIT License.
 
 Copyright (c) 2026 Mohamad Hoirul Anam.
