@@ -1,7 +1,5 @@
 ![image](https://e.top4top.io/p_38929qmjo1.png)
 
-![image](https://e.top4top.io/p_38929qmjo1.png)
-
 # KEBU-PROJECT
 
 > **Extract the Sweetness of Data.**
