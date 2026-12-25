@@ -1,0 +1,25 @@
+Rows before: 100
+Rows after: 98
+Duplicates removed: 2
+Removed User_Ids: [12, 80]
+Nulls before imputation:
+User_Id        0
+Timestamp      0
+Gender         0
+Job Profile    0
+Experience     0
+              ..
+DD4            0
+DD5            0
+DD6            0
+DD7            0
+DD8            0
+Length: 64, dtype: int64
+
+Nulls after imputation: 0
+Not Specified counts:
+Series([], dtype: float64)
+Off-scale anomalies: 0
+Normalized-label anomalies: 53
+Straight-line flags: 3
+IQR outliers: 0

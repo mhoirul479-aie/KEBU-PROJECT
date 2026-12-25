@@ -1,0 +1,33 @@
+Row count before: 2129
+
+Exact duplicates removed: 0
+
+Suffixed-ID duplicates removed: 0
+
+Row count after dedup: 2129
+
+Final row count: 2129
+
+Missing values before imputation:
+enrollee_id                 0
+city                        0
+city_development_index      0
+gender                    508
+relevant_experience         0
+enrolled_university        31
+education_level            52
+major_discipline          312
+experience                  5
+company_size              622
+company_type              634
+last_new_job               40
+training_hours              0
+
+'Not Specified' fill counts:
+{'gender': 508, 'company_size': 622, 'company_type': 634, 'major_discipline': 312}
+
+Domain anomaly counts:
+{'gender_other': 24, 'training_hours_gt_300': 19}
+
+IQR outlier counts:
+{'training_hours': 122, 'city_development_index': 0}

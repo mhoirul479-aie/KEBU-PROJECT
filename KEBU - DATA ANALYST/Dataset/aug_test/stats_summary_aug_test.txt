@@ -1,0 +1,343 @@
+=== Numeric Descriptive Statistics (transposed) ===
+                                 count          mean          std    min       25%        50%       75%        max
+enrollee_id                     2129.0  16861.614843  9576.846029  3.000  8562.000  16816.000  25129.00  33353.000
+city_development_index          2129.0      0.824984     0.125074  0.448     0.698      0.903      0.92      0.949
+experience                      2129.0     10.102395     6.859207  0.000     4.000      9.000     16.00     21.000
+last_new_job                    2129.0      1.995303     1.642646  0.000     1.000      1.000      3.00      5.000
+training_hours                  2129.0     64.983091    60.238660  1.000    23.000     47.000     86.00    334.000
+experience_imputed              2129.0      0.002349     0.048416  0.000     0.000      0.000      0.00      1.000
+last_new_job_imputed            2129.0      0.018788     0.135808  0.000     0.000      0.000      0.00      1.000
+training_hours_imputed          2129.0      0.000000     0.000000  0.000     0.000      0.000      0.00      0.000
+education_level_imputed         2129.0      0.024425     0.154400  0.000     0.000      0.000      0.00      1.000
+enrolled_university_imputed     2129.0      0.014561     0.119815  0.000     0.000      0.000      0.00      1.000
+relevant_experience_imputed     2129.0      0.000000     0.000000  0.000     0.000      0.000      0.00      0.000
+gender_imputed                  2129.0      0.238610     0.426334  0.000     0.000      0.000      0.00      1.000
+company_size_imputed            2129.0      0.292156     0.454860  0.000     0.000      0.000      1.00      1.000
+company_type_imputed            2129.0      0.297792     0.457395  0.000     0.000      0.000      1.00      1.000
+major_discipline_imputed        2129.0      0.146548     0.353738  0.000     0.000      0.000      0.00      1.000
+anomaly_gender_other            2129.0      0.011273     0.105599  0.000     0.000      0.000      0.00      1.000
+anomaly_training_hours_high     2129.0      0.008924     0.094069  0.000     0.000      0.000      0.00      1.000
+training_hours_outlier          2129.0      0.057304     0.232477  0.000     0.000      0.000      0.00      1.000
+city_development_index_outlier  2129.0      0.000000     0.000000  0.000     0.000      0.000      0.00      0.000
+
+=== Median / Quartiles ===
+                                    0.25       0.50      0.75
+enrollee_id                     8562.000  16816.000  25129.00
+city_development_index             0.698      0.903      0.92
+experience                         4.000      9.000     16.00
+last_new_job                       1.000      1.000      3.00
+training_hours                    23.000     47.000     86.00
+experience_imputed                 0.000      0.000      0.00
+last_new_job_imputed               0.000      0.000      0.00
+training_hours_imputed             0.000      0.000      0.00
+education_level_imputed            0.000      0.000      0.00
+enrolled_university_imputed        0.000      0.000      0.00
+relevant_experience_imputed        0.000      0.000      0.00
+gender_imputed                     0.000      0.000      0.00
+company_size_imputed               0.000      0.000      1.00
+company_type_imputed               0.000      0.000      1.00
+major_discipline_imputed           0.000      0.000      0.00
+anomaly_gender_other               0.000      0.000      0.00
+anomaly_training_hours_high        0.000      0.000      0.00
+training_hours_outlier             0.000      0.000      0.00
+city_development_index_outlier     0.000      0.000      0.00
+
+=== Categorical / Flag Frequency Counts ===
+
+-- city --
+city
+city_103    473
+city_21     318
+city_16     168
+city_114    155
+city_160    113
+city_136     60
+city_67      39
+city_11      30
+city_102     30
+city_75      30
+city_71      29
+city_104     27
+city_61      24
+city_73      23
+city_28      22
+city_90      22
+city_100     21
+city_65      20
+city_149     18
+city_116     16
+city_46      16
+city_36      16
+city_23      16
+city_173     15
+city_45      15
+city_128     14
+city_162     14
+city_159     14
+city_134     13
+city_50      13
+city_74      13
+city_99      12
+city_64      12
+city_40      12
+city_150     11
+city_105     11
+city_10      11
+city_123     11
+city_19      10
+city_101     10
+city_13      10
+city_41       9
+city_138      9
+city_98       9
+city_83       9
+city_27       9
+city_165      9
+city_158      8
+city_97       7
+city_57       7
+city_24       7
+city_143      7
+city_115      7
+city_77       6
+city_152      6
+city_91       6
+city_176      5
+city_89       5
+city_76       5
+city_70       5
+city_26       4
+city_127      4
+city_30       4
+city_9        4
+city_69       3
+city_44       3
+city_53       3
+city_72       3
+city_94       3
+city_175      3
+city_118      3
+city_80       3
+city_2        3
+city_1        2
+city_33       2
+city_167      2
+city_20       2
+city_155      2
+city_145      2
+city_43       2
+city_126      2
+city_142      2
+city_14       1
+city_117      1
+city_106      1
+city_12       1
+city_37       1
+city_82       1
+city_121      1
+city_180      1
+city_141      1
+city_107      1
+city_42       1
+city_144      1
+city_79       1
+city_133      1
+city_78       1
+city_25       1
+city_179      1
+city_171      1
+city_157      1
+city_31       1
+city_84       1
+city_93       1
+city_139      1
+city_48       1
+city_39       1
+city_54       1
+
+-- gender --
+gender
+Male             1460
+Not Specified     508
+Female            137
+Other              24
+
+-- relevant_experience --
+relevant_experience
+Has relevant experience    1524
+No relevant experience      605
+
+-- enrolled_university --
+enrolled_university
+no_enrollment       1550
+Full time course     435
+Part time course     144
+
+-- education_level --
+education_level
+Graduate          1321
+Masters            496
+High School        222
+Phd                 54
+Primary School      36
+
+-- major_discipline --
+major_discipline
+STEM               1621
+Not Specified       312
+Humanities           80
+Other                40
+Business Degree      37
+No Major             22
+Arts                 17
+
+-- company_size --
+company_size
+Not Specified    622
+50-99            338
+100-500          318
+10000+           217
+10/49            172
+<10              163
+1000-4999        143
+500-999           88
+5000-9999         68
+
+-- company_type --
+company_type
+Pvt Ltd                1141
+Not Specified           634
+Public Sector           127
+Funded Startup           97
+Early Stage Startup      65
+NGO                      53
+Other                    12
+
+-- experience_imputed --
+experience_imputed
+0    2124
+1       5
+
+-- last_new_job_imputed --
+last_new_job_imputed
+0    2089
+1      40
+
+-- training_hours_imputed --
+training_hours_imputed
+0    2129
+
+-- education_level_imputed --
+education_level_imputed
+0    2077
+1      52
+
+-- enrolled_university_imputed --
+enrolled_university_imputed
+0    2098
+1      31
+
+-- relevant_experience_imputed --
+relevant_experience_imputed
+0    2129
+
+-- gender_imputed --
+gender_imputed
+0    1621
+1     508
+
+-- company_size_imputed --
+company_size_imputed
+0    1507
+1     622
+
+-- company_type_imputed --
+company_type_imputed
+0    1495
+1     634
+
+-- major_discipline_imputed --
+major_discipline_imputed
+0    1817
+1     312
+
+-- anomaly_gender_other --
+anomaly_gender_other
+0    2105
+1      24
+
+-- anomaly_training_hours_high --
+anomaly_training_hours_high
+0    2110
+1      19
+
+-- training_hours_outlier --
+training_hours_outlier
+0    2007
+1     122
+
+-- city_development_index_outlier --
+city_development_index_outlier
+0    2129
+
+=== Top 5 / Bottom 5 Rankings ===
+
+-- city_development_index TOP5 --
+ enrollee_id  city_development_index
+         288                   0.949
+         560                   0.949
+        4166                   0.949
+        6058                   0.949
+       15150                   0.949
+-- city_development_index BOTTOM5 --
+ enrollee_id  city_development_index
+       18752                   0.448
+       22527                   0.448
+       21308                   0.479
+       31672                   0.479
+       26180                   0.487
+
+-- experience TOP5 --
+ enrollee_id  experience
+         129        21.0
+         137        21.0
+         172        21.0
+         268        21.0
+         370        21.0
+-- experience BOTTOM5 --
+ enrollee_id  experience
+         181         0.0
+        1319         0.0
+        2530         0.0
+        3374         0.0
+        4450         0.0
+
+-- last_new_job TOP5 --
+ enrollee_id  last_new_job
+         129           5.0
+         172           5.0
+         268           5.0
+         288           5.0
+         319           5.0
+-- last_new_job BOTTOM5 --
+ enrollee_id  last_new_job
+           3           0.0
+          28           0.0
+          37           0.0
+          40           0.0
+         185           0.0
+
+-- training_hours TOP5 --
+ enrollee_id  training_hours
+        7443             334
+       17854             334
+        1346             332
+        2326             332
+       24845             332
+-- training_hours BOTTOM5 --
+ enrollee_id  training_hours
+       27199               1
+       31098               1
+       12994               2
+       13543               2
+       16079               2
