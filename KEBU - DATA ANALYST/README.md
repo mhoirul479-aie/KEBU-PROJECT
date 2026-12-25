@@ -19,9 +19,11 @@ An end-to-end multi-agent data analytics workflow designed to automate data prof
 - **Header-Grounded Counting & Strict Reference Keys:** Enforced direct header counting on `clean_data` rather than relying on pre-feature-engineering `Length:` outputs from cleaning logs, excluded identifier/flag columns from measurement-level comparisons, and separated `row index` from identifier values.
 - **Mitigated False-Positive QA & Plan-vs-Code Drift:** Enforced strict half-up rounding, verbatim metric citation, `Option A / Option B` output gating, explicit pre-cleaning vs. post-cleaning reference keys, and code-first generation (`Reason` written *after* the script so descriptions strictly match plotted charts).
 
+[DEMO - VIDEO](https://youtu.be/qKbPtIIuTMY)
+
 [Visit - Project](https://partyrock.aws/u/anam2105/OBZhUa65x5tv/KEBU-DATA-ANALYST)
 
-[Workflow KEBU - DATA ANALYST](assets/WORKFLOW.png)
+![Workflow KEBU - DATA ANALYST](assets/WORKFLOW.png)
 
 ## Validated Datasets
 
