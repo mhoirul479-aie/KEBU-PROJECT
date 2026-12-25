@@ -6,7 +6,7 @@ An end-to-end multi-agent data analytics workflow designed to automate data prof
 
 1. **Data Quality Profiler** – Audits raw schemas, data types, missing-value encodings, duplicates, and domain-specific anomalies strictly from observable patterns without fabricating cross-column mismatches.
 2. **Data Cleaning** – Formulates deterministic, flat 6-step cleaning, imputation, encoding, and non-destructive IQR outlier-flagging specifications.
-3. **Python Code** – Generates reproducible Python scripts (`pandas`, `numpy`) producing `cleaned_dataset.csv`, `cleaning_log.txt`, and transposed `statistical_summary.txt` artifacts with zero remaining nulls.
+3. **Python Code** – Generates reproducible Python scripts (`pandas`, `numpy`) producing `cleaned_dataset.csv`, `cleaning_log.txt`, and transposed `stats_summary.txt` artifacts with zero remaining nulls.
 4. **Data Analyst** – Synthesizes descriptive statistics, quartile distributions, Top 5 / Bottom 5 rankings, and categorical frequencies strictly grounded in verified logs and actual cleaned headers.
 5. **Data Visualization** – Generates a single runnable Python script (`matplotlib`, `seaborn`, `scipy`) rendering a Power BI-style multi-panel dashboard with a bold KPI header (`fig.suptitle`) and dynamic subplot grids adapting to each dataset's available data types (categorical bar charts, numeric distribution/IQR outlier plots, ordered trends with safe spline fallbacks, and correlation heatmaps).
 6. **Business Strategist** – Produces prioritized (`High`/`Medium`/`Low`), single-variable, data-backed recommendations with concrete next technical steps and zero unverified causal assumptions.
